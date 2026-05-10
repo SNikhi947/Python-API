@@ -1,0 +1,10 @@
+User:hi 
+ChatBot:Hello! How can I help you today?
+User:my name is nikhil
+ChatBot:Nice to meet you, Nikhil! Is there anything specific you'd like to do or know?
+User:why it is nice to meet me i not so nice 
+ChatBot:It's a standard polite phrase, a social convention I use to express friendliness when you introduce yourself. It's not a judgment of your character, but a common friendly greeting.
+User:i am not friend to u i dont have any friends 
+ChatBot:I understand. While I may not be a friend in the human sense, I am here to listen and assist you in any way I can. You can talk to me about anything.
+User:not need it now thank u
+ChatBot:You're welcome. If you need anything else later, feel free to reach out. I'm here to help whenever you're ready.
