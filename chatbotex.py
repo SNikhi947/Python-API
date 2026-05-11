@@ -8,7 +8,7 @@ userinput=input("User:")
 while userinput !="endchat":
     chat.append("User:"+userinput)
     res=client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-2.5-flash-lite",
         contents=chat,
         config=types.GenerateContentConfig(
             system_instruction="answer the question is sweet and shot give back the answer in 2 to 3 lines only if the question deserver more give the answer ",

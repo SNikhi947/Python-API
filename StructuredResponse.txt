@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Virat Kohli",
+    "details": [
+      "Former captain of the Indian cricket team.",
+      "One of the greatest batsmen of all time.",
+      "Holds numerous batting records in all formats of the game.",
+      "Known for his aggressive style and fitness."
+    ]
+  },
+  {
+    "name": "Rohit Sharma",
+    "details": [
+      "Current captain of the Indian cricket team in limited-overs formats.",
+      "One of the most successful batsmen in ODIs, particularly known for his three double centuries.",
+      "A prolific opener and a powerful striker of the ball.",
+      "Captained Mumbai Indians to multiple IPL titles."
+    ]
+  },
+  {
+    "name": "Jasprit Bumrah",
+    "details": [
+      "One of the premier fast bowlers in world cricket.",
+      "Known for his unique action, pace, and Yorkers.",
+      "Effective in all three formats of the game.",
+      "A vital member of the Indian bowling attack."
+    ]
+  },
+  {
+    "name": "Ravindra Jadeja",
+    "details": [
+      "An exceptional all-rounder.",
+      "A brilliant left-arm spinner, a sharp fielder, and a capable lower-order batsman.",
+      "Consistently performs well across formats.",
+      "Known for his athleticism on the field."
+    ]
+  },
+  {
+    "name": "Suryakumar Yadav",
+    "details": [
+      "Currently one of the most dynamic T20 batsmen in the world.",
+      "Known for his innovative shots and ability to score all around the ground.",
+      "Has a remarkable strike rate in T20 internationals.",
+      "Often referred to as 'SKY'."
+    ]
+  }
+]
